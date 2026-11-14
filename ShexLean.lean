@@ -5,6 +5,8 @@ import ShexLean.Common.Typing
 import ShexLean.Common.DisjointUnion
 import ShexLean.InheritanceCore.Decidable
 import ShexLean.InheritanceCore.SchemaDecidable
+import ShexLean.InheritanceCore.Locality
+import ShexLean.InheritanceCore.Algorithm2
 import ShexLean.Shex2017Schemas.Syntax
 import ShexLean.Shex2017Schemas.Semantics
 import ShexLean.Shex2017Schemas.Stratification
@@ -30,6 +32,8 @@ import ShexLean.Shex2025Inheritance.Termination
 import ShexLean.Shex2025Inheritance.Proposition1
 import ShexLean.Shex2025Inheritance.Lemma2
 import ShexLean.Shex2025Inheritance.Algorithm1
+import ShexLean.Shex2025Inheritance.Locality
+import ShexLean.Shex2025Inheritance.Algorithm2
 import ShexLean.Shex2025Inheritance.Decidable
 import ShexLean.Shex2025Inheritance.Render
 import ShexLean.Shex2026InheritanceDisjunction.Syntax
@@ -39,5 +43,7 @@ import ShexLean.Shex2026InheritanceDisjunction.Termination
 import ShexLean.Shex2026InheritanceDisjunction.Proposition1
 import ShexLean.Shex2026InheritanceDisjunction.Lemma2
 import ShexLean.Shex2026InheritanceDisjunction.Algorithm1
+import ShexLean.Shex2026InheritanceDisjunction.Locality
+import ShexLean.Shex2026InheritanceDisjunction.Algorithm2
 import ShexLean.Shex2026InheritanceDisjunction.Decidable
 import ShexLean.Shex2026InheritanceDisjunction.Render

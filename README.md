@@ -137,6 +137,11 @@ definitions of `InheritanceCore/` (refer to the next list).
   file gives the instance of `InheritanceSemantics` and Proposition 1.
 - `Shex2025Inheritance/Lemma2.lean`, `Algorithm1.lean`: Lemma 2 and the
   correctness of the algorithm of §5, for this development.
+- `Shex2025Inheritance/Locality.lean`, `Algorithm2.lean`: the recursive
+  validation algorithm of §5 ("a recursive algorithm that computes only a
+  portion of τmax"), proved correct for this development.
+  `Locality.lean` proves that `n ⊨ s` uses the typing only at the
+  neighbours of `n`.
 - `Shex2025Inheritance/Decidable.lean`, `Render.lean`: refer to
   "Decidability".
 - `Shex2025Inheritance/examples/`: each numbered example from the paper,
@@ -160,6 +165,16 @@ development that gives an instance of `InheritanceSemantics`:
   sketch.
 - `InheritanceCore/Algorithm1.lean`: the validation algorithm of §5,
   proved correct.
+- `InheritanceCore/Locality.lean`, `InheritanceCore/Algorithm2.lean`: the
+  recursive validation algorithm of §5, proved correct
+  (`prove_correct`). The paper says only that the 2017 algorithm "also
+  works for ShEx with inheritance". It gives no algorithm and no proof.
+  The adaptation has two changes. The dependency set of `(n, z)` has the
+  labels that `z` reaches in `D_S`, so it includes the ancestors (rule 18)
+  and the descendants (abstract labels). The local check is the one of
+  Definition 4, as in Algorithm 1. The proof needs one more fact about the
+  semantics, the class `LocalSemantics`: `n ⊨ s` uses the typing only at
+  the objects of `neigh_G(n)`.
 - `InheritanceCore/SchemaDecidable.lean`: computable ancestor sets.
 
 ## What is implemented (2026 exploration: disjunctive `extends`)
@@ -229,6 +244,8 @@ There is no `sorry` in the directory.**
 - `Shex2026InheritanceDisjunction/Lemma2.lean`, `Algorithm1.lean`: Lemma 2
   and the correctness of Algorithm 1, for this development (the generic
   proofs of `InheritanceCore/`).
+- `Shex2026InheritanceDisjunction/Locality.lean`, `Algorithm2.lean`: the
+  recursive validation algorithm, proved correct for this development.
 - `Shex2026InheritanceDisjunction/Decidable.lean`, `Render.lean`:
   decidability and rendering for the relaxed semantics. Refer to
   "Decidability" above for the new bound on `pick`.
