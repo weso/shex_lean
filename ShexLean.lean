@@ -38,6 +38,7 @@ import ShexLean.Shex2025Inheritance.Locality
 import ShexLean.Shex2025Inheritance.Algorithm2
 import ShexLean.Shex2025Inheritance.Complexity.Problem
 import ShexLean.Shex2025Inheritance.Complexity.Hardness
+import ShexLean.Shex2025Inheritance.Complexity.Hardness2017
 import ShexLean.Shex2025Inheritance.Complexity.Certificate
 import ShexLean.Shex2025Inheritance.Complexity.Cost
 import ShexLean.Shex2025Inheritance.Complexity.Oracle

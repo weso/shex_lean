@@ -150,6 +150,11 @@ definitions of `InheritanceCore/` (refer to the next list).
     Validation is NP-hard (`validation_NP_hard`). With `not`, it is also
     coNP-hard (`validation_coNP_hard`). Thus, with `not`, validation is
     not in NP unless NP = coNP, and Proposition 2 needs a restriction.
+  - `Hardness2017.lean`: the same two reductions for the schemas of the
+    2017 paper, which have `NOT` and no `extends`
+    (`validation2017_NP_hard`, `validation2017_coNP_hard`). Thus, the
+    coNP-hardness does not come from `extends`. The 2017 paper makes no
+    claim about the complexity of validation.
   - `Certificate.lean`: in the fragment with no `not` and no
     `restr(x)`, validation is in NP (`validation_in_NP`). A computable
     `check` verifies certificates of size at most `8 · (N + 1)^7`. The
