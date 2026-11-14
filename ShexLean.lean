@@ -7,6 +7,8 @@ import ShexLean.InheritanceCore.Decidable
 import ShexLean.InheritanceCore.SchemaDecidable
 import ShexLean.InheritanceCore.Locality
 import ShexLean.InheritanceCore.Algorithm2
+import ShexLean.InheritanceCore.MaxFixedPoint
+import ShexLean.InheritanceCore.OracleCalls
 import ShexLean.Shex2017Schemas.Syntax
 import ShexLean.Shex2017Schemas.Semantics
 import ShexLean.Shex2017Schemas.Stratification
@@ -34,6 +36,11 @@ import ShexLean.Shex2025Inheritance.Lemma2
 import ShexLean.Shex2025Inheritance.Algorithm1
 import ShexLean.Shex2025Inheritance.Locality
 import ShexLean.Shex2025Inheritance.Algorithm2
+import ShexLean.Shex2025Inheritance.Complexity.Problem
+import ShexLean.Shex2025Inheritance.Complexity.Hardness
+import ShexLean.Shex2025Inheritance.Complexity.Certificate
+import ShexLean.Shex2025Inheritance.Complexity.Cost
+import ShexLean.Shex2025Inheritance.Complexity.Oracle
 import ShexLean.Shex2025Inheritance.Decidable
 import ShexLean.Shex2025Inheritance.Render
 import ShexLean.Shex2026InheritanceDisjunction.Syntax

@@ -144,6 +144,23 @@ definitions of `InheritanceCore/` (refer to the next list).
   neighbours of `n`.
 - `Shex2025Inheritance/Decidable.lean`, `Render.lean`: refer to
   "Decidability".
+- `Shex2025Inheritance/Complexity/`: Proposition 2 ("validation is
+  NP-complete"), checked in Lean.
+  - `Hardness.lean`: two reductions from Exact Cover, with linear size.
+    Validation is NP-hard (`validation_NP_hard`). With `not`, it is also
+    coNP-hard (`validation_coNP_hard`). Thus, with `not`, validation is
+    not in NP unless NP = coNP, and Proposition 2 needs a restriction.
+  - `Certificate.lean`: in the fragment with no `not` and no
+    `restr(x)`, validation is in NP (`validation_in_NP`). A computable
+    `check` verifies certificates of size at most `8 · (N + 1)^7`. The
+    NP-hardness reduction stays in this fragment (`posSchema_fragment`).
+  - `Cost.lean`: in an explicit cost model, `check` costs a polynomial in
+    `N` (`costCheck_poly`), and the reductions cost `(|I| + 1)²`.
+  - `Oracle.lean`: in general, Algorithm 1 decides validation with at most
+    `(2 · N²)²` local checks (`validation_oracle_calls`).
+  - The NP-completeness of Exact Cover is not proved in Lean. Mathlib has
+    no NP class. The cost model is a model: it does not measure the
+    compiled code.
 - `Shex2025Inheritance/examples/`: each numbered example from the paper,
   with the same structure as the 2017 side.
 
@@ -176,6 +193,10 @@ development that gives an instance of `InheritanceSemantics`:
   semantics, the class `LocalSemantics`: `n ⊨ s` uses the typing only at
   the objects of `neigh_G(n)`.
 - `InheritanceCore/SchemaDecidable.lean`: computable ancestor sets.
+- `InheritanceCore/MaxFixedPoint.lean`: `τ_max` is a fixed point of the
+  local check (`mem_Typing8_iff`).
+- `InheritanceCore/OracleCalls.lean`: Algorithm 1 calls the local check at
+  most `(|Nodes(G)| · |Y ∪ X|)²` times (`oracleCalls_le`).
 
 ## What is implemented (2026 exploration: disjunctive `extends`)
 
